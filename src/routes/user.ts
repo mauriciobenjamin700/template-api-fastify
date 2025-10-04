@@ -1,8 +1,8 @@
 import { randomUUID } from "node:crypto";
 import z from "zod";
 
-import { UserCreateSchema, UserResponseSchema } from "../schemas";
-import { fastifyTypedInstance } from "../types";
+import { UserCreateSchema, UserResponseSchema } from "../schemas/index.js";
+import { fastifyTypedInstance } from "../types/index.js";
 
 interface User {
     id: string;

@@ -3,6 +3,7 @@
 import eslint from '@eslint/js';
 import tseslint from 'typescript-eslint';
 import importPlugin from 'eslint-plugin-import';
+import nodePlugin from 'eslint-plugin-node';
 
 export default [
   eslint.configs.recommended,
@@ -10,6 +11,7 @@ export default [
   {
     plugins: {
       import: importPlugin,
+      node: nodePlugin,
     },
     settings: {
       'import/resolver': {
@@ -59,6 +61,7 @@ export default [
       ],
       'import/newline-after-import': 'error',
       'import/no-duplicates': 'error',
+
       'sort-imports': [
         'error',
         {

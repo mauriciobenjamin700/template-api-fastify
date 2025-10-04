@@ -9,7 +9,7 @@ import {
     ZodTypeProvider,
 } from "fastify-type-provider-zod";
 
-import userRoutes from "./routes/user";
+import userRoutes from "./routes/user.js";
 
 const app = fastify().withTypeProvider<ZodTypeProvider>();
 

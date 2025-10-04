@@ -5,3 +5,17 @@
 # Folders
 
 node_modules/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# Database
+*.db
+*.sqlite
