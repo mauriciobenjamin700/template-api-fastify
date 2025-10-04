@@ -1,7 +1,8 @@
-import z from "zod";
-import { fastifyTypedInstance } from "../types";
 import { randomUUID } from "node:crypto";
+import z from "zod";
+
 import { UserCreateSchema, UserResponseSchema } from "../schemas";
+import { fastifyTypedInstance } from "../types";
 
 interface User {
     id: string;
@@ -10,28 +11,27 @@ interface User {
     password: string;
 }
 
-const  users: User[] = [];
+const users: User[] = [];
 
 const tags = ["Users"];
 
 export default async function routes(app: fastifyTypedInstance) {
     app.get(
-        "/users", 
+        "/users",
         {
             schema: {
                 tags: tags,
                 description: "Get all users",
                 summary: "List users",
                 response: {
-                    200: z.array(UserResponseSchema)
-                }
-            }
+                    200: z.array(UserResponseSchema),
+                },
+            },
         },
         async () => {
             return users;
         }
     );
-
 
     app.post(
         "/users",
@@ -42,9 +42,9 @@ export default async function routes(app: fastifyTypedInstance) {
                 tags: tags,
                 summary: "Create user",
                 response: {
-                    201: UserResponseSchema
-                }
-            }
+                    201: UserResponseSchema,
+                },
+            },
         },
         async (request, reply) => {
             const { name, email, password } = request.body;

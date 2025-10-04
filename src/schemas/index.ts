@@ -1,11 +1,11 @@
-import * as z from 'zod';
+import * as z from "zod";
 
 // Schemas
 
 export const UserCreateSchema = z.object({
     name: z.string().min(3),
     email: z.email(),
-    password: z.string().min(6)
+    password: z.string().min(6),
 });
 
 export const UserResponseSchema = z.object({

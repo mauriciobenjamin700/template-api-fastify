@@ -1,4 +1,10 @@
-import {FastifyInstance, FastifyBaseLogger, RawReplyDefaultExpression, RawRequestDefaultExpression, RawServerDefault } from "fastify";
+import {
+    FastifyBaseLogger,
+    FastifyInstance,
+    RawReplyDefaultExpression,
+    RawRequestDefaultExpression,
+    RawServerDefault,
+} from "fastify";
 import { ZodTypeProvider } from "fastify-type-provider-zod";
 
 export type fastifyTypedInstance = FastifyInstance<
@@ -7,4 +13,4 @@ export type fastifyTypedInstance = FastifyInstance<
     RawReplyDefaultExpression,
     FastifyBaseLogger,
     ZodTypeProvider
->
+>;
